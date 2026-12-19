@@ -1,0 +1,15 @@
+{
+  "name": "Chezy Chaos",
+  "short_name": "Chezy Chaos",
+  "id": "com.whatisupstudio.chezychaos",
+  "description": "",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": [{
+        "src": "chezy chaos vector.png",
+        "sizes": "512x512"
+      }]
+}
